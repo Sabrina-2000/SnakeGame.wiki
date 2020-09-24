@@ -5,5 +5,5 @@
 
 **Introduction**
 
-The Snake game is a game originated in the 1976 and numerous versions have been implemented into multiple platforms. Player of this game controls a line that behaves like a snake that increase in length as it moves while avoiding to bump into its "body" and other obstacles (if present).
+Snake game is a game where the player manoeuvres a line (snake) which grows in length, with the line itself being the primary obstacle. The player controls the snake on the bordered plane using the keyboard Up, Down, Left and Right button. The snake continually gets longer when it eaten the fruits. The player loses when the snake runs into itself or eaten the obstacles.
 
