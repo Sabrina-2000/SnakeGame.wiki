@@ -1,7 +1,7 @@
 # **Team Members:**
-1. Wee Chien (100086343)
+1. Wee Chien (100086343)  (Leader)
 2. Lau Young Kang (100085104)
-3. Sabrina Tan Zing Tong (101217063) (Leader)
+3. Sabrina Tan Zing Tong (101217063)
 
 # **Introduction**
 
